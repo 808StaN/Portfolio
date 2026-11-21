@@ -86,7 +86,7 @@
 .more-projects-image {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   height: auto;
   object-fit: contain;
   background: #32162f;
@@ -229,7 +229,7 @@
 
 @media (min-width: 1280px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
   .more-projects-panel {
-    --more-card-width: min(740px, calc((var(--portfolio-height) - 500px) * 1.6), calc(100cqw - 280px));
+    --more-card-width: min(740px, calc((var(--portfolio-height) - 500px) * 16 / 9), calc(100cqw - 280px));
     height: var(--portfolio-height);
   }
 
@@ -335,7 +335,7 @@
 
   @media (max-width: 1599px) {
     .more-projects-panel {
-      --more-card-width: min(740px, max(520px, calc((var(--portfolio-height) - 320px) * 1.6)), calc(100cqw - 240px));
+      --more-card-width: min(740px, max(520px, calc((var(--portfolio-height) - 320px) * 16 / 9)), calc(100cqw - 240px));
     }
 
     .more-projects-inner {

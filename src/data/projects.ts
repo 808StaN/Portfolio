@@ -17,8 +17,8 @@ import openStudio2Original from "../assets/projects/openstudio2.jpg";
 import openStudio31100 from "../assets/projects/openstudio3.jpg?w=1100&format=jpg&quality=95";
 import openStudio3Original from "../assets/projects/openstudio3.jpg";
 import chatTracePreview from "../assets/projects/ChatTrace.webp";
-import slodkoSlonyPreview from "../assets/projects/SlodkoSlonyMore.webp";
-import jobFitPreview from "../assets/projects/JobFit.webp";
+import slodkoSlonyPreview from "../assets/projects/Slodko-slony.webp";
+import jobFitPreview from "../assets/projects/Job-fit.webp";
 import { sectionColors, type ShaderPalette } from "../constants/sectionColors";
 
 export interface ProjectImage {

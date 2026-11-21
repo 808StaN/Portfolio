@@ -182,7 +182,7 @@ export default function MoreProjects() {
               <ul className="more-projects-track">
                 {moreProjects.map((project, index) => (
                   <li className="more-projects-card" key={project.id} data-more-project-index={index}>
-                    <img className="more-projects-image" src={project.image} alt={`${project.title} preview`} width="1600" height="1000" loading={loadImages ? 'eager' : 'lazy'} decoding="async" />
+                    <img className="more-projects-image" src={project.image} alt={`${project.title} preview`} width="1600" height="900" loading={loadImages ? 'eager' : 'lazy'} decoding="async" />
                     {!horizontal && <ProjectCaption project={project} index={index} />}
                   </li>
                 ))}
