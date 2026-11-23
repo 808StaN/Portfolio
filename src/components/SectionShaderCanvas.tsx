@@ -126,7 +126,7 @@ export default function SectionShaderCanvas({ palette, heroCapable, hero, active
             scale: 1, shapeSdfUrl: '/react-logo_sdf.bin', speed: -0.19, thickness: 0.45,
           }, 'hero');
         }
-        add('noise', BlueNoise, { contrast: -0.2, balance: 0 }, 'root', { opacity: 0.25, blendMode: 'overlay' });
+        add('noise', BlueNoise, { contrast: -0.2, balance: 0 }, 'root', { opacity: 0.1, blendMode: 'overlay' });
 
         // Keep one fixed composition per slot, with no cold pipeline switches while scrolling.
         await renderer.renderAndWait({ waitForGpu: false });
